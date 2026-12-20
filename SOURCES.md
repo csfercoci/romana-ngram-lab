@@ -11,6 +11,16 @@ Nu folosim OpenSubtitles/OPUS: frecvențele RO sunt contaminate de traduceri fă
 
 De aici s-au generat `scripts/dist/ro.json`, `ro_bigrams_150k.txt`, `ro_trigrams_100k.txt`.
 
+## ro.wikisource.org (domeniu public)
+
+- Opere libere: comediile lui Caragiale, Slavici, Creangă, Delavrancea, Istrati, Rebreanu. Diacritice comma-below, verificate per text.
+- `scripts/ro_wikisource.py` → `data/wikisource/` (gitignored). Respinge orice text cu cedilla sau scris fără diacritice.
+- Registrul de dialog/propoziții scurte de care are nevoie tastatura.
+
+## De ce nu Biblia Cornilescu
+
+Traducerea e din 1924, dar autorul a murit în 1975: în UE drepturile țin până în 2045. Nu e domeniu public în România, deși unele surse o așa o prezintă. Se evită într-un repo public.
+
 ## readerbench/ro-stories (HuggingFace, Apache-2.0)
 
 - https://huggingface.co/datasets/readerbench/ro-stories — beletristică RO, 19 autori, 1263 texte, ~2,55M cuvinte.
