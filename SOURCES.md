@@ -11,6 +11,12 @@ Nu folosim OpenSubtitles/OPUS: frecvențele RO sunt contaminate de traduceri fă
 
 De aici s-au generat `scripts/dist/ro.json`, `ro_bigrams_150k.txt`, `ro_trigrams_100k.txt`.
 
+## Biblia Cornilescu (local only, not redistributed)
+
+- https://github.com/Amosamevor/Bible-json — Cornilescu 1924, JSON.
+- **Copyright**: traducerea e din 1924, dar autorul a murit în 1975, deci în UE drepturile țin până în 2045. Nu e domeniu public în România, deși unele surse o prezintă așa. Se folosește doar local, în `data/biblia/` (gitignored), nu se redistribuie în repo.
+- `scripts/ro_biblia.py` modernizează ortografia interbelică (`pămîntul` → `pământul`, `faţa` → `fața`) și filtrează cu Hunspell `ro_RO` modern, păstrând doar versetele scrise cum se scrie azi.
+
 ## ro.wikisource.org (domeniu public)
 
 - Opere libere: comediile lui Caragiale, Slavici, Creangă, Delavrancea, Istrati, Rebreanu. Diacritice comma-below, verificate per text.
